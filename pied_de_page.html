@@ -1,0 +1,180 @@
+<footer class="site-footer">
+
+    <div class="foot-zellige"></div>
+
+    <div class="footer-services">
+
+        <div class="service-item">
+            <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3m-4 9h10l-4-8v5H8v3z"/></svg>
+            </div>
+            <div class="service-text">
+                <h3>Livraison Partout au Maroc</h3>
+                <p>À partir de 30 DH · 2-5 jours</p>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 0 0 4.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 0 1-15.357-2m15.357 2H15"/></svg>
+            </div>
+            <div class="service-text">
+                <h3>Retour Garanti</h3>
+                <p>Remboursement sous 30 jours</p>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div class="service-text">
+                <h3>Paiement Sécurisé</h3>
+                <p>Paiement en espèces à la livraison</p>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+            </div>
+            <div class="service-text">
+                <h3>Artisanat Authentique</h3>
+                <p>Certifié artisans du Maroc</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>Wear by élégance</h4>
+            <p>Boutique d'artisanat marocain d'exception. Chaque pièce est fabriquée à la main par des artisans certifiés.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Navigation</h4>
+            <a href="index.php">Accueil</a>
+            <a href="index.php?cat=femme">Femmes</a>
+            <a href="index.php?cat=homme">Hommes</a>
+            <a href="index.php?cat=Bijoux">Bijoux</a>
+            <a href="index.php?cat=enfant">Enfants</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="#">📧 contact@estoreart.ma</a>
+            <a href="#">📞 +212 6XX-XXXXXX</a>
+            <a href="#">📍 Maroc</a>
+        </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+        © 2026 E-Store Art &nbsp;·&nbsp; Artisanat Marocain d'Exception &nbsp;·&nbsp; Tous droits réservés
+    </div>
+
+</footer>
+
+<style>
+/* ── FOOT ZELLIGE ────────────────────────────────── */
+.foot-zellige {
+    height: 5px;
+    background: repeating-linear-gradient(90deg,
+        var(--or)    0px,  var(--or)    4px,
+        var(--bord)  4px,  var(--bord)  8px,
+        var(--or-l)  8px,  var(--or-l)  12px,
+        var(--bord-d) 12px, var(--bord-d) 16px
+    );
+}
+
+/* ── FOOTER SERVICES ─────────────────────────────── */
+.footer-services {
+    display: flex;
+    flex-wrap: wrap;
+    border-top: none;
+    border-bottom: 1px solid rgba(218, 215, 50, 0.416);
+}
+.site-footer .service-item {
+    padding: 22px 28px;
+    display: flex; align-items: center; gap: 16px;
+    flex: 1; min-width: 200px;
+    border-right: 1px solid rgba(161, 5, 5, 0.811);
+    transition: background .25s;
+    cursor: default;
+    text-decoration: none; color: inherit;
+    position: relative;
+    overflow: hidden;
+}
+.site-footer .service-item::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, var(--or), var(--bord));
+    transform: scaleX(0);
+    transition: transform .35s ease;
+}
+.site-footer .service-item:hover::after { transform: scaleX(1); }
+.site-footer .service-item:last-child { border-right: none; }
+.site-footer .service-item:hover { background: rgba(200,151,42,.06); }
+
+.site-footer .service-icon {
+    width: 44px; height: 44px; flex-shrink: 0;
+    border: 1px solid rgba(200,151,42,.2);
+    border-radius: 3px;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(245,230,192,.07);
+    transition: all .25s;
+}
+.site-footer .service-icon svg {
+    width: 20px; height: 20px;
+    stroke: rgba(200,151,42,.7); fill: none;
+    stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+    transition: stroke .25s;
+}
+.site-footer .service-item:hover .service-icon { background: rgba(200,151,42,.15); border-color: var(--or); }
+.site-footer .service-item:hover .service-icon svg { stroke: var(--or); }
+
+.site-footer .service-text h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: .82rem; font-weight: 600;
+    color: rgba(245,230,192,.85); margin-bottom: 3px; letter-spacing: .5px;
+}
+.site-footer .service-text p {
+    font-size: .68rem; font-style: italic;
+    color: rgba(200,151,42,.55); letter-spacing: .3px;
+    font-family: 'Jost', sans-serif;
+}
+
+/* ── FOOTER GRID ─────────────────────────────────── */
+.site-footer .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr;
+    gap: 32px; padding: 36px 32px 28px;
+}
+.site-footer .footer-col h4 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--or); font-size: 1rem;
+    margin-bottom: 14px; letter-spacing: 2px;
+    text-transform: uppercase; font-weight: 600;
+}
+.site-footer .footer-col p,
+.site-footer .footer-col a {
+    color: rgba(245,230,192,.45); font-size: .78rem;
+    line-height: 2.1; display: block; text-decoration: none;
+    transition: color .2s; font-weight: 300;
+    font-family: 'Jost', sans-serif;
+}
+.site-footer .footer-col a:hover { color: var(--or-pale); }
+
+/* ── FOOTER BOTTOM ───────────────────────────────── */
+.site-footer .footer-bottom {
+    text-align: center; padding: 16px 32px 20px;
+    border-top: 1px solid rgba(200,151,42,.1);
+    color: rgba(200,151,42,.3); font-size: .62rem;
+    letter-spacing: 1.8px; text-transform: uppercase;
+    font-family: 'Jost', sans-serif; font-weight: 300;
+}
+
+@media (max-width: 768px) {
+    .footer-services { flex-direction: column; }
+    .site-footer .service-item { border-right: none; border-bottom: 1px solid rgba(200,151,42,.08); }
+    .site-footer .footer-grid { grid-template-columns: 1fr; gap: 20px; padding: 24px 20px; }
+}
+</style>
